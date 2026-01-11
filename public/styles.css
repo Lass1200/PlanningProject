@@ -1,0 +1,92 @@
+/* Reset léger */
+* {
+    box-sizing: border-box;
+}
+
+/* Page globale */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f2f2f2;
+}
+
+/* Conteneur principal centré */
+.container {
+    width: 1000px;
+    max-width: 95%;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* Titre */
+h1 {
+    margin-bottom: 25px;
+}
+
+/* Sélecteur d’année */
+.year-select {
+    margin-bottom: 25px;
+}
+
+.year-select select {
+    padding: 6px 10px;
+    font-size: 14px;
+}
+
+/* Tableau planning */
+table {
+    margin: 0 auto 25px auto;
+    border-collapse: collapse;
+}
+
+td {
+    width: 220px;
+    height: 90px;
+    padding: 10px;
+    text-align: center;
+    vertical-align: middle;
+    border: 1px solid #ccc;
+    font-weight: bold;
+}
+
+/* Select éplucheur */
+select {
+    margin-top: 8px;
+    padding: 6px;
+    border-radius: 6px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Bouton */
+button {
+    padding: 10px 25px;
+    font-size: 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: #333;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #555;
+}
+
+/* Statistiques */
+h2 {
+    margin-top: 40px;
+}
+
+ol {
+    display: inline-block;
+    text-align: left;
+    margin: 15px auto 0 auto;
+    padding-left: 20px;
+}
